@@ -27,15 +27,6 @@ orgs.newOrg('tools.shellwax', 'eclipse-shellwax') {
       value: "pass:bots/tools.shellwax/projects-storage.eclipse.org/username",
     },
   ],
-  webhooks+: [
-    orgs.newOrgWebhook('https://ci.eclipse.org/shellwax/github-webhook/') {
-      content_type: "json",
-      events+: [
-        "pull_request",
-        "push"
-      ],
-    },
-  ],
   _repositories+:: [
     orgs.newRepo('shellwax') {
       allow_merge_commit: true,
